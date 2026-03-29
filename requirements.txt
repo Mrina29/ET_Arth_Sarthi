@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langchain
+langchain-openai
+langgraph
+PyPDF2
+pandas
+yfinance
+python-dotenv
+streamlit
